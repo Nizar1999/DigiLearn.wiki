@@ -1,10 +1,10 @@
-Entity Relationship Diagram: https://ibb.co/Jp8w4JY
+Entity Relationship Diagram: https://ibb.co/Jp8w4JY \n
 The course class is supposed to represent the courses, it has a composition relationship with the Chapter class as each course has its own chapters.Each chapter has one question, and each question has an array of possible answers. 
-
+\n
 The question class is a super class of the ImageMCQ and TextMCQ classes, as both are types of questions. 
-
+\n
 The Reader class contains methods used for Reading files while the Writer class contains methods used for writing to files. 
-
+\n
 The Account class represents the data each account is supposed to hold, and the Password class contains the methods for the encryption algorithm. 
 
 The GUI class contains methods so that each method is a frame, this allows easy transitions between frames as all that is needed is to call a method to get its frame and GUI components. This class is arguably the most important one, as it interacts with all other classes according to each frame’s needs. 
