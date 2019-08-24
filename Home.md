@@ -1,4 +1,4 @@
-https://ibb.co/Jp8w4JY
+Entity Relationship Diagram: https://ibb.co/Jp8w4JY
 The course class is supposed to represent the courses, it has a composition relationship with the Chapter class as each course has its own chapters.Each chapter has one question, and each question has an array of possible answers. 
 
 The question class is a super class of the ImageMCQ and TextMCQ classes, as both are types of questions. 
