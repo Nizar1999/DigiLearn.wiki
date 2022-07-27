@@ -8,7 +8,7 @@ The GUI class contains methods so that each method is a frame, this allows easy 
   
 The Driver class not mentioned in this UML holds the main method, and it also contains a method that loads all the data from files to the corresponding classes on program start up.   
   
-![](./screenshots/Courses.png)
+![Courses](./screenshots/Courses.png)
 Upon looking at the above screenshot, one can notice that all the courses are presented as folders by their names and that there exists a Metadata text file containing the names of all courses. Each course folder also contains the corresponding chapters as folders themselves.  
   
 ![](./screenshots/Meta.png) 
